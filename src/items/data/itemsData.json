@@ -1,0 +1,14 @@
+[
+  {
+    "purchases": [
+      {
+        "id": "A1",
+        "name": "Night Vision",
+        "type": "optics",
+        "quantity": 3,
+        "pricePerUnit": 2000
+      }
+    ],
+    "hasImage": false
+  }
+]
